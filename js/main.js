@@ -1,3 +1,4 @@
+/*
 document.write("Hello, World!");
 
 function firstFunc(){
@@ -36,3 +37,35 @@ function izvjestaj(ime, broj1, broj2, broj3, broj4, broj5){
 }
 
 console.log(izvjestaj("Marko", 70, 80, 90, 60, 75));
+
+*/
+
+var naslov = document.getElementById("naslov");
+var btn1 = document.getElementById("btn1");
+
+btn1.onclick = function(){
+    naslov.innerHTML = "Promijenjen naslov";
+    naslov.style.color = "red";
+    naslov.style.fontSize = "30px";
+}
+
+var tekst = document.getElementById("tekst");
+var sakrij = document.getElementById("sakrij");
+var prikazi = document.getElementById("prikazi");
+
+sakrij.onclick = function(){
+    tekst.style.display = "none";
+}
+prikazi.onclick = function(){
+    tekst.style.display = "block";
+}
+
+var kvadrat = document.getElementById("kvadrat");
+
+kvadrat.onmouseover = function(){
+    kvadrat.style.backgroundColor = "blue";
+}
+
+kvadrat.onmouseout = function(){
+    kvadrat.style.backgroundColor = "lightgray";
+}
